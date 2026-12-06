@@ -11,11 +11,11 @@ NLC Improved
 :::
 
 ::: screenshots
-![Скріншот 1](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/1.png)
-![Скріншот 2](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/2.png)
-![Скріншот 3](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/3.png)
-![Скріншот 4](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/4.png)
-![Скріншот 5](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/5.png)
+![Скріншот 1](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/1.jpg)
+![Скріншот 2](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/2.jpg)
+![Скріншот 3](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/3.jpg)
+![Скріншот 4](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/4.jpg)
+![Скріншот 5](https://raw.githubusercontent.com/I-AmDead/NLC_Assets/main/screenshots/5.jpg)
 :::
 
 ::: buttons
