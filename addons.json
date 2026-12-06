@@ -1,0 +1,19 @@
+[
+  {
+    "id": "Autumn",
+    "name": "Autumn",
+    "category": "Flora",
+    "markdownFile": "addons/Autumn/Autumn.md",
+    "version": "0.1",
+    "downloadUrl": "https://github.com/I-AmDead/ST_Assets/releases/download/Addons/gamedata.sqz_autumn"
+  },
+
+  {
+    "id": "Wasteland",
+    "name": "Wasteland",
+    "category": "Flora",
+    "markdownFile": "addons/Wasteland/Wasteland.md",
+    "version": "0.1",
+    "downloadUrl": "https://github.com/I-AmDead/NLC_Assets/releases/download/Addons/gamedata.sqz_wasteland"
+  }
+]
