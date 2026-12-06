@@ -19,8 +19,8 @@ NLC Improved
 :::
 
 ::: buttons
-[Project thread on AP-PRO](https://ap-pro.ru/forums/topic/12275-nlc-improved/)
-[Technical support on Discord](https://discord.gg/KqVkQXFkZZ)
+[AP-PRO](https://ap-pro.ru/forums/topic/12275-nlc-improved/)
+[Discord](https://discord.gg/KqVkQXFkZZ)
 :::
 
 <span style="color: #f0a25b;">**Platform**</span> · OGSR Engine
